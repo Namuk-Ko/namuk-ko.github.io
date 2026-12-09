@@ -37,7 +37,8 @@ companies:
               - "Prometheus·Grafana 모니터링과 Slack 알림, 전면 장애 원인(인덱스 설정 누락으로 인한 메모리 초과) 규명 및 영구 조치"
           - text: "중간 저장소 Kudu/Impala에서 Aurora로 무중단 전환"
         tags: [Qdrant, Elasticsearch, Aurora, LLM, Prometheus, Grafana]
-      - name: "Data Atlas 프로젝트 제안 · 데이터 제품 7종 리니지(계보) 확정"
+      - name: "Data Atlas 프로젝트 제안 · 데이터 제품 7종의 국가별 처리 로직 분석·정리"
+        date: "2025.12 ~ 2026.11"
         points:
           - text: "국가별로 데이터와 처리 로직이 달라 서비스까지의 전체 흐름을 아는 사람이 없는 문제를 발견해 프로젝트 제안"
             sub:

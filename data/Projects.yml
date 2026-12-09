@@ -29,14 +29,14 @@ items:
     flow: ["Elasticsearch", "LLM 키워드·요약", "Aurora", "Qdrant"]
     tags: [Qdrant, Elasticsearch, Aurora, Prometheus, Grafana]
 
-  - title: "특허-논문-Web 통합 기술전략 시스템"
+  - title: "특허-논문-Web 통합 기술전략 시스템 기획·구축"
     meta: "2022.10 ~ 2024.12 · 광개토연구소 with 삼성전자"
     featured: true
     rows:
       - label: "문제"
         text: "특허와 논문·GitHub 데이터를 엮어 저널·학회·기관 단위의 기술전략 지표를 제공해야 함"
       - label: "판단"
-        text: "Semantic Scholar·OpenAlex 등 복수 학술 DB를 통합하고 MariaDB(Aria) Bulk Insert 최적화와 Ray 병렬 수집으로 대용량 적재"
+        text: "과제 기획과 전략 수립부터 데이터 수집·가공·분석까지 전 과정을 직접 맡음. Semantic Scholar·OpenAlex 등 복수 학술 DB를 통합하고 Bulk Insert 최적화와 Ray 병렬 수집으로 대용량 적재"
       - label: "결과"
         text: "학술논문 2억 건+ DB와 특허 연계, 기관별 지표 산출, Airflow 월 단위 자동 갱신"
     flow: ["학술 DB 수집", "통합·정제", "MariaDB", "Spark 지표 산출", "ES · MongoDB"]
