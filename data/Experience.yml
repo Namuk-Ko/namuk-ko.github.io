@@ -23,10 +23,11 @@ companies:
             sub:
               - "한 화합물이 여러 SMILES로 표기되는 점을 반영해 InChIKey 기준의 동일성 판단 원칙 정의"
               - "Delta Lake 적재, Elasticsearch·ScyllaDB 서빙 분담"
-          - text: "LLM 기반 특허-화합물 추출 파이프라인 구축과 정답셋 기반 품질 기준 수립"
+          - text: "LLM 기반 특허-화합물 추출 파이프라인 구축, 간이 평가셋(silver set)으로 추출 방식 평가"
           - text: "외부 화학 특화 LLM 검증, 협업사 창구 및 C레벨 보고"
             sub:
-              - "협업사가 제시한 성능 점수를 자체 환경에서 재현하는 비교 실험 설계"
+              - "오픈소스 LLM을 베이스라인으로 협업사 제시 성능 점수를 자체 환경에서 재현하는 비교 실험 설계"
+              - "자체 구축한 golden set 정량 평가와 전문가 선호도 평가로 탑재 판단, 이 평가 기준이 이후 모델 간 성능 비교 기준으로 쓰임"
         tags: [LLM, RDKit, Databricks, Delta Lake, Elasticsearch, ScyllaDB]
       - name: "특허 의미 기반 검색 구축·운영 · 데이터 플랫폼"
         date: "2025.08 ~ 2026.11"
