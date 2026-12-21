@@ -35,7 +35,7 @@ companies:
           - text: "정답셋이 없는 상태에서 심사관 인용 기반 평가 기준과 임베딩 입력을 설계해 검색 구성 결정"
           - text: "특허 1억 건 벡터 검색 파이프라인 구축, Qdrant 5노드 클러스터 설계·운영"
             sub:
-              - "Prometheus·Grafana 모니터링과 Slack 알림, 전면 장애 원인(인덱스 설정 누락으로 인한 메모리 초과) 규명 및 영구 조치"
+              - "Prometheus·Grafana 모니터링과 Slack 알림, 전면 장애 원인(인덱스 설정 누락으로 인한 메모리 초과) 규명 후 수정, 이후 재발 없음"
           - text: "중간 저장소 Kudu/Impala에서 Aurora로 무중단 전환"
         tags: [Qdrant, Elasticsearch, Aurora, LLM, Prometheus, Grafana]
       - name: "Data Atlas 프로젝트 제안 · 데이터 제품 7종의 국가별 처리 로직 분석·정리"
