@@ -1,0 +1,64 @@
+# 회사 > roles > points 구조. 텍스트 안의 **강조**는 Teal 고정폭 수치로 표시됨
+# Experience는 기간·역할·범위 위주로 짧게. 판단 과정과 상세 수치는 Projects에 둔다
+period: "2020.08 ~ 2026.11"
+
+companies:
+  - company: "(주)워트인텔리전스"
+    title: "데이터 엔지니어"
+    date: "2025.07 ~ 2026.11"
+    desc: "AI 특허 검색·분석 서비스 키워트(keywert)와 특허 특화 LLM을 운영하는 IP 테크 기업 (2015년 설립, 2026년 시리즈B)"
+    roles:
+      - name: "화학/바이오 특허 검색 서비스 데이터 TF(태스크포스) 리드"
+        date: "2026.01 ~ 2026.11"
+        points:
+          - text: "데이터 측 5인 TF를 이끌며 서비스 범위와 3단계 로드맵, 제공 필드, 품질 기준을 제안하고 **2026.09** 1단계 베타 오픈"
+            sub:
+              - "데이터의 의미와 제공 가능 범위를 설명하고 팀 간 이해 차이를 조율해 베타 범위 확정"
+          - text: "화합물 데이터 모델과 특허-화합물 관계를 설계하고 LLM 추출 파이프라인 구축"
+            sub:
+              - "Delta Lake에 적재하고 Elasticsearch와 ScyllaDB로 서비스에 제공"
+          - text: "상업적으로 이용할 수 있는 데이터만 수집하는 기준을 문서화하고 적용"
+          - text: "추출용 LLM과 별개로, 화학 특화 LLM의 도입을 판단할 3개 평가 기준을 세우고 결과를 경영진의 판단 자료로 제공"
+            sub:
+              - "화학 질의응답, 문장 속 화학식 인식, 특허 기반 심화 질의응답. 이후 모델 비교에도 사용"
+        tags: [Python, SQL, LLM, RDKit, Databricks, Delta Lake, Elasticsearch, ScyllaDB]
+      - name: "특허 의미 기반 검색(벡터 검색) 구축·운영"
+        date: "2025.08 ~ 2026.11"
+        points:
+          - text: "검색 평가 기준을 설계하고 특허 1억 건의 벡터 검색 파이프라인과 Qdrant 클러스터 구축·운영"
+          - text: "온프레미스 서버의 Airflow로 돌리던 파이프라인을 Databricks로 이전하고, 중간 저장소를 Kudu/Impala에서 Aurora로 중단 없이 전환"
+          - text: "Prometheus·Grafana로 상태를 확인하고 Slack으로 알림 전송, 메모리 초과 장애는 원인을 찾아 수정했고 이후 같은 장애 없음"
+        tags: [Python, Qdrant, Elasticsearch, Aurora, Airflow, Databricks, Prometheus, Grafana]
+      - name: "데이터 흐름 정리와 운영 품질"
+        points:
+          - text: "데이터 흐름을 한곳에 정리하는 Data Atlas 프로젝트를 제안하고, 3인 협업에서 가공 로직 추적 담당 (2025.12 ~ 2026.11)"
+            sub:
+              - "국가별 Java·Airflow·Databricks 파이프라인을 역추적해 필드별 출처와 가공 로직 문서화"
+          - text: "Data PO와 함께 특허 패밀리(같은 발명을 여러 나라에 출원한 묶음), 인용 등 데이터 제품 7종의 개선 과제 우선순위 정리"
+          - text: "주 단위 온콜로 에러 비율을 분석하고 코드에서 원인을 찾아 수정"
+        tags: [Airflow, Databricks]
+
+  - company: "(주)광개토연구소"
+    title: "선임연구원"
+    date: "2020.08 ~ 2024.12"
+    desc: "특허·산업 데이터를 결합한 특허 분석 서비스 patentpia를 운영하는 특허 빅데이터·AI 기업"
+    note: "병역: 전문연구요원 복무 완료 (2020.08 ~ 2023.08)"
+    roles:
+      - name: "과제 제안과 PM"
+        points:
+          - text: "삼성전자 연계 중소벤처기업부 과제로 특허-논문-Web 통합 기술전략 시스템 기획·구축"
+            sub:
+              - "적은 인원에서 기획부터 데이터 엔지니어링, 분석까지 대부분 직접 수행 (2022.10 ~ 2024.12)"
+          - text: "AI바우처 등 정부 지원 과제를 제안하고 기획부터 개발까지 단독 수행"
+            sub:
+              - "국가 R&D 과제 DB를 구축해 특허와 연계하고, 제안요청서(RFP) 추천 알고리즘 구현"
+      - name: "데이터 엔지니어링 · ML"
+        points:
+          - text: "경제 뉴스를 매일 수집해 기업 이벤트별로 분류하고 특허 출원인별로 제공"
+          - text: "한국·미국 특허 권리자의 경쟁기업 DB와 특허 거절 DB 구축"
+          - text: "대용량 MariaDB ERD 설계와 Airflow ETL 파이프라인 구축, Python·Spark로 전처리해 Elasticsearch·MongoDB로 서비스에 제공"
+          - text: "발명자 국적 추정 모델 기획·총괄 (2024.06 ~ 2024.10)"
+            sub:
+              - "GPT-2 시퀀스 분류 fine-tuning, FastAPI로 서빙"
+          - text: "유사기업 추천을 기획하고, 회사에 있던 키워드 추천, 유망성 평가, 특허 소송 가능성 예측 모델을 이어받아 담당"
+        tags: [Python, SQL, Spark, MariaDB, Airflow, Elasticsearch, MongoDB, FastAPI, XGBoost, LightGBM]

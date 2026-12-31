@@ -1,0 +1,30 @@
+# 첫 화면(hero) 영역
+eyebrow: "DATA ENGINEER · DATA TF LEAD · PhD"
+career:
+  - company: "워트인텔리전스"
+    role: "데이터 엔지니어, 2026.01부터 데이터 TF 리드 · 2025.07 ~ 2026.11"
+  - company: "광개토연구소"
+    role: "선임연구원 · 2020.08 ~ 2024.12"
+headline: "서로 다른 데이터를 연계해 새로운 검색·분석 축을 만드는 일을 해왔습니다."
+intro: "박사논문의 특허-상표 연계에서 시작해 특허-논문·뉴스로, 특허-화합물로 이어졌습니다."
+
+# 핵심 강점: 주장 하나에 근거 하나. 자세한 과정은 Projects에 둔다
+strengths:
+  - title: "필요한 데이터를 정의합니다"
+    text: "신규 서비스의 범위와 3단계 로드맵을 제안하고 제공 필드와 품질 기준을 정해, 착수 9개월 만에 1단계 베타를 열었습니다."
+  - title: "측정해서 결정합니다"
+    text: "정답셋이 없으면 기준부터 세웁니다. 동의어 매칭의 precision이 7.5%인 것을 확인하고 LLM 추출로 바꿨습니다."
+  - title: "만들고 운영까지 책임집니다"
+    text: "특허 1억 561만 건의 벡터 검색을 직접 구축하고 갱신 중에도 검색이 멈추지 않게 운영했습니다."
+
+# label: 버튼 텍스트, url: 링크 (빈 값이면 표시 안 함)
+links:
+  - label: "kmu1009@gmail.com"
+    url: "mailto:kmu1009@gmail.com"
+  - label: "Google Scholar"
+    url: "https://scholar.google.com/citations?hl=ko&user=v8c3weAAAAAJ"
+  - label: "GitHub"
+    url: ""
+
+# 푸터에 표시할 내용 수정일 (내용을 고칠 때 같이 갱신)
+updated: "2026.12"
